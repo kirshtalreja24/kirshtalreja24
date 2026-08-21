@@ -1,85 +1,66 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1200&color=39FF14&center=true&vCenter=true&width=650&lines=root%40kirsh%3A~%24+whoami;CS+student+%7C+Full-Stack+%2B+AI%2FML+dev;root%40kirsh%3A~%24+status;compiling+dreams...+%E2%9C%93" alt="Typing SVG" />
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:39FF14&height=180&section=header&text=KIRSH%20TALREJA&fontSize=42&fontColor=39FF14&fontAlignY=38&animation=fadeIn&desc=building%20things%20with%20code%20%26%20coffee&descAlignY=58&descColor=94a3b8" width="100%"/>
+
 </div>
 
 ###
 
 <div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&label=&color=1DA1F2&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="twitter logo"  />
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-39FF14?style=for-the-badge&logo=linkedin&logoColor=0f172a&labelColor=0f172a" height="28" alt="linkedin"/>
+  </a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=kirshtalreja24.kirshtalreja24&style=for-the-badge&color=0f172a" height="28" alt="visitors"/>
+</div>
+
+###
+
+```bash
+$ cat about_me.json
+{
+  "role"        : "Computer Science student & developer",
+  "location"    : "Pakistan 🇵🇰",
+  "focus"       : ["Full-Stack Development", "AI/ML Projects"],
+  "currently"   : "diving deeper into AI & optimization techniques",
+  "off_the_clock": ["competitive programming", "badminton 🏸"]
+}
+```
+
+###
+
+<h3 align="left">> tech_stack --list</h3>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,js,ts,react,redux,nodejs,express,fastapi,html,css,bootstrap,mongodb,mysql,git,figma,ps,canva&theme=dark&perline=9" alt="tech stack" />
+</div>
+
+###
+
+<h3 align="left">> stats --github</h3>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kirshtalreja24&show_icons=true&theme=synthwave&hide_border=true&count_private=true&include_all_commits=true" height="165" alt="github stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirshtalreja24&layout=compact&theme=synthwave&hide_border=true&langs_count=8" height="165" alt="top languages"/>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=kirshtalreja24&locale=en&mode=daily&theme=radical&hide_border=true&border_radius=8&order=3" height="180" alt="streak graph"/>
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=kirshtalreja24&theme=radical&no-frame=true&row=1&column=6&margin-w=8" alt="trophies"/>
 </div>
 
 ###
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=kirshtalreja24.kirshtalreja24&"  />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39FF14,100:0f172a&height=100&section=footer" width="100%"/>
+
+<sub>thanks for stopping by — now go build something 🔥</sub>
+
 </div>
-
-###
-
-<h1 align="center">hey there 👋</h1>
-
-###
-
-<h3 align="left">👩‍💻  About Me</h3>
-
-###
-
-<p align="left">I'm a Computer Science student and developer from Pakistan 🇵🇰  <br><br>🔭 I’m working on Full Stack Development and AI/ML Projects <br>📚 I'm currently diving deeper into AI and optimization techniques  <br>⚡ In my free time I practice competitive programming and play badminton</p>
-
-###
-
-<h3 align="left">🛠 Language and tools</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="canva logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" height="40" alt="express logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="40" alt="fastapi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" height="40" alt="kaggle logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" height="40" alt="redux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg" height="40" alt="photoshop logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   My Stats :</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=kirshtalreja24&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
