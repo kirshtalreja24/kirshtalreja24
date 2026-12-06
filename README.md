@@ -44,12 +44,15 @@ kirsh@github:~$ echo $STATUS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=kirshtalreja24&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirshtalreja24&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top languages" />
+<!-- cards below are generated daily by .github/workflows/profile-cards.yml -->
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Contribution graph" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="170" alt="GitHub stats" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=kirshtalreja24&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kirshtalreja24&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+<img src="https://raw.githubusercontent.com/kirshtalreja24/kirshtalreja24/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
 </div>
 
