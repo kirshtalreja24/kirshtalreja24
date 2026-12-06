@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Kirsh+%F0%9F%91%8B;Full+Stack+Developer;AI%2FML+Enthusiast;Competitive+Programmer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=FF79C6&center=true&vCenter=true&width=600&lines=Hey+there%2C+I'm+Kirsh+%F0%9F%91%8B;Full+Stack+Developer;AI%2FML+Enthusiast;Competitive+Programmer" alt="Typing SVG" />
 
 <a href="https://www.linkedin.com/in/kirsh-talreja-194a77293/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://kirsh-spiddy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=00FF9C" alt="Portfolio" /></a>
+<a href="https://kirsh-spiddy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-282A36?style=for-the-badge&logo=About.me&logoColor=FF79C6" alt="Portfolio" /></a>
 <img src="https://visitor-badge.laobi.icu/badge?page_id=kirshtalreja24.kirshtalreja24" alt="visitors" />
 
 </div>
@@ -45,12 +45,10 @@ kirsh@github:~$ echo $STATUS
 <div align="center">
 
 <!-- cards below are generated daily by .github/workflows/profile-cards.yml -->
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Contribution graph" />
+<img src="./profile-summary-card-output/dracula/3-stats.svg" height="170" alt="GitHub stats" />
+<img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" height="170" alt="Top languages" />
 
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="170" alt="GitHub stats" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=kirshtalreja24&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=kirshtalreja24&theme=dracula&hide_border=true" alt="GitHub streak" />
 
 <img src="https://raw.githubusercontent.com/kirshtalreja24/kirshtalreja24/output/github-snake-dark.svg" width="100%" alt="Contribution snake" />
 
@@ -60,6 +58,6 @@ kirsh@github:~$ echo $STATUS
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=8B949E&center=true&vCenter=true&width=500&lines=%24+exit+%E2%80%94+thanks+for+visiting!" alt="footer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=BD93F9&center=true&vCenter=true&width=500&lines=%24+exit+%E2%80%94+thanks+for+visiting!" alt="footer" />
 
 </div>
